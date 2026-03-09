@@ -122,12 +122,25 @@ body {
     color: #fff;
 }
 
+.download-button.megarexciting {
+    background-color: #ff0303;
+}
+
 .download-button.primary:hover {
     background-color: #333;
 }
 
 .download-button.primary:active {
     background-color: #333;
+}
+
+.download-button.outline {
+    background-color: #e6e5e0;
+    color: #333;
+}
+
+.download-button.secondary:hover {
+    background-color: #D8D6CE;
 }
 
 .page-label {
